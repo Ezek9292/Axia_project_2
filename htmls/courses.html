@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EzeLearn - Courses</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-50 flex">
+  <!-- Sidebar (reuse from dashboard) -->
+  <aside class="w-64 bg-white shadow-md min-h-screen hidden md:block">
+    <div class="p-6 text-xl font-bold text-blue-600">EzeLearn</div>
+    <nav class="space-y-4 px-4">
+      <a href="dashboard.html" class="flex items-center space-x-2 text-gray-700 hover:text-blue-600"><i data-lucide="home"></i><span>Dashboard</span></a>
+      <a href="courses.html" class="flex items-center space-x-2 text-blue-600 font-semibold"><i data-lucide="book-open"></i><span>Courses</span></a>
+      <a href="assignments.html" class="flex items-center space-x-2 text-gray-700 hover:text-blue-600"><i data-lucide="check-circle"></i><span>Assignments</span></a>
+      <a href="profile.html" class="flex items-center space-x-2 text-gray-700 hover:text-blue-600"><i data-lucide="user"></i><span>Profile</span></a>
+    </nav>
+  </aside>
+
+  <div class="flex-1 flex flex-col">
+    <header class="bg-white shadow px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-gray-800">Courses</h1>
+    </header>
+
+    <main class="p-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" id="coursesGrid"></main>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    async function loadCourses() {
+      const res = await fetch('https://fakestoreapi.com/products');
+      const data = await res.json();
+      const container = document.getElementById('coursesGrid');
+
+      data.forEach(course => {
+        const card = document.createElement('div');
+        card.className = "bg-white rounded-xl shadow p-4 flex flex-col";
+        card.innerHTML = `
+          <img src="${course.image}" alt="${course.title}" class="h-40 object-contain mb-4 mx-auto">
+          <h2 class="font-semibold text-lg mb-2">${course.title}</h2>
+          <p class="text-gray-600 text-sm flex-grow">${course.description.slice(0,80)}...</p>
+          <button class="mt-4 bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700">Enroll</button>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    loadCourses();
+  </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EzeLearn - Learn Anytime</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-md fixed w-full z-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <span class="text-blue-600 font-bold text-xl">EzeLearn</span>
+      </div>
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex space-x-6 text-gray-700">
+        <a href="#home" class="hover:text-blue-600">Home</a>
+        <a href="#features" class="hover:text-blue-600">Features</a>
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+        <a href="./htmls/signup.html" target="_blank" class="hover:text-blue-600">Signup</a>
+        <a href="./htmls/login.html" target="_blank" class="hover:text-white-600 bg-blue-600 rounded-lg text-white px-4">Login</a>
+      </nav>
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-gray-700">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+      <nav class="flex flex-col p-4 space-y-2 text-gray-700">
+        <a href="#home" class="hover:text-blue-600">Home</a>
+        <a href="#features" class="hover:text-blue-600">Features</a>
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+        <a href="./htmls/signup.html" target="_blank" class="hover:text-blue-600">Signup</a>
+        <a href="./htmls/login.html" target="_blank" class="hover:text-blue-600 bg-blue-600 rounded-lg text-white px-4">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-gray-50 pt-24">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+      <!-- Text -->
+      <div>
+        <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
+          Learn Smarter, <span class="text-blue-600">Anytime, Anywhere</span>
+        </h1>
+        <p class="text-lg text-gray-600 mb-6">
+          EzeLearn is your interactive platform for mastering new skills with engaging lessons, quizzes, and community support.
+        </p>
+        <a href="./htmls/signup.html" class="bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700 transition">
+          Get Started
+        </a>
+      </div>
+      <!-- Illustration -->
+      <div class="flex justify-center">
+        <img src="./images/happy stdent.png" alt="Learning illustration" class="w-80 md:w-full" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-10">Features to Boost Your Learning</h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Card -->
+        <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+          <i data-lucide="book-open" class="mx-auto w-10 h-10 text-blue-600 mb-4"></i>
+          <h3 class="text-xl font-semibold mb-2">Interactive Lessons</h3>
+          <p class="text-gray-600">Engage with practical lessons designed for real-world application.</p>
+        </div>
+        <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+          <i data-lucide="check-circle" class="mx-auto w-10 h-10 text-blue-600 mb-4"></i>
+          <h3 class="text-xl font-semibold mb-2">Quizzes & Assessments</h3>
+          <p class="text-gray-600">Test your knowledge with interactive quizzes and instant feedback.</p>
+        </div>
+        <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+          <i data-lucide="users" class="mx-auto w-10 h-10 text-blue-600 mb-4"></i>
+          <h3 class="text-xl font-semibold mb-2">Community Support</h3>
+          <p class="text-gray-600">Connect with peers and mentors for collaborative learning.</p>
+        </div>
+        <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+          <i data-lucide="award" class="mx-auto w-10 h-10 text-blue-600 mb-4"></i>
+          <h3 class="text-xl font-semibold mb-2">Certificates</h3>
+          <p class="text-gray-600">Earn certificates to showcase your achievements and skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">About EzeLearn</h2>
+      <p class="text-gray-600 text-lg leading-relaxed">
+        EzeuLearn is built to make education more accessible, engaging, and effective. 
+        Our mission is to empower learners worldwide with modern tools and resources that make knowledge easy to absorb and fun to explore.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-10">
+    <div class="max-w-7xl mx-auto px-6 grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+      <!-- Links -->
+      <div>
+        <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="#about" class="hover:text-white">About</a></li>
+          <li><a href="#privacy" class="hover:text-white">Privacy Policy</a></li>
+          <li><a href="#contact" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Socials -->
+      <div>
+        <h3 class="text-white font-semibold mb-4">Follow Us</h3>
+        <div class="flex space-x-4">
+          <a href="#"><i data-lucide="facebook" class="w-6 h-6 hover:text-white"></i></a>
+          <a href="#"><i data-lucide="twitter" class="w-6 h-6 hover:text-white"></i></a>
+          <a href="#"><i data-lucide="linkedin" class="w-6 h-6 hover:text-white"></i></a>
+        </div>
+      </div>
+      <!-- Copyright -->
+      <div class="sm:col-span-2 md:col-span-1 flex items-end justify-center md:justify-end">
+        <p class="text-sm">© 2025 EzeLearn. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
